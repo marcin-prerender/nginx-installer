@@ -125,7 +125,7 @@ def add_map_section(config: list) -> None:
         "args": ["$uri", "$prerender"],
         "block": [
             {"directive": "default", "args": ["$x_prerender"]},
-            {"directive": "~*\\.(js|css|xml|less|png|jpg|jpeg|gif|pdf|txt|ico|rss|zip|mp3|rar|exe|wmv|doc|avi|ppt|mpg|mpeg|tif|wav|mov|psd|ai|xls|mp4|m4a|swf|dat|dmg|iso|flv|m4v|torrent|ttf|woff|woff2|svg|eot)", "args": ["0"]}
+            {"directive": "~*\\.(js|css|xml|less|png|jpg|jpeg|gif|pdf|txt|ico|rss|zip|mp3|rar|exe|wmv|doc|avi|ppt|mpg|mpeg|tif|wav|mov|psd|ai|xls|mp4|m4a|swf|dat|dmg|iso|flv|m4v|torrent|ttf|woff|woff2|svg|eot|otf|webp|avif|webmanifest)", "args": ["0"]}
         ]
     }
 
